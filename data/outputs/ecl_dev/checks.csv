@@ -1,0 +1,7 @@
+check,expected,actual,passed
+movement reconciles,11817.89,11817.89,True
+ECL bounds,"0, True","0, True",True
+coverage rises with stage,True,True,True
+one ECL per loan and scenario,84000,84000,True
+one loan by hand,333.51,333.51,True
+saved tables,"['ecl_by_scenario', 'ecl_by_stage', 'ecl_movement', 'loan_ecl', 'loan_scenario_ecl', 'run_info']","['ecl_by_scenario', 'ecl_by_stage', 'ecl_movement', 'loan_ecl', 'loan_scenario_ecl', 'run_info']",True

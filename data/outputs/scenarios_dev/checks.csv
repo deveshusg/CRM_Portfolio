@@ -1,0 +1,4 @@
+check,expected,actual,passed
+scenario set complete,"weights = 1, paths and years complete","1.0, True, True",True
+reversion and ordering,"reverted, downside worst","True, downside",True
+live scenario PDs,41598,41598,True

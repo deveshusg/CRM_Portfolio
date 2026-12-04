@@ -1,0 +1,4 @@
+check,expected,actual,passed
+annuity formula,954.83 and 0,954.83 and 0.000000,True
+uplift trained before test,"0 missing, train < test","0, 2022-12 < 2023-01",True
+saved tables,"['balance_paths', 'ead_errors', 'method_choice', 'run_info', 'uplift_factors']","['balance_paths', 'ead_errors', 'method_choice', 'run_info', 'uplift_factors']",True

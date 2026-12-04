@@ -1,0 +1,5 @@
+model,measure,value,status
+origination scorecard,"score PSI, worst quarter 2016Q1",0.0046,green
+12-month PD,PD PSI at 2026-06,0.0902,green
+12-month PD,calibration: dates flagged,14.0,see chart
+lifetime PD,backtests outside 95% interval,9.0,see table

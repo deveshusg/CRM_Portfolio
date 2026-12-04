@@ -1,0 +1,8 @@
+.venv/
+data/raw/
+data/db/
+review/
+PLAN.md
+archive/
+__pycache__/
+.ipynb_checkpoints/

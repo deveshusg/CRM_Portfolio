@@ -1,0 +1,4 @@
+trigger,fires,detail
+coefficient unusable (wrong sign),True,hpi_growth
+scenario outside fitted range,True,weighted lifetime PD +1.0186% points from extrapolation
+policy breaks the macro link,True,COVID forbearance 2020-21: left out of the fit; see section 4
