@@ -1,0 +1,3 @@
+id,model,area,finding,evidence,severity,action
+D-01,all,default definition,"Cure rule (3 clean months) reviewed by reading the code, not re-derived",episodes and cures come from 1_data/01; only first default months were recounted,low,Re-derive cures in the next validation cycle
+D-02,all,data quality,estimated_ltv complete for only 91.7% of months,"threshold green >= 95%, red < 90%",medium,Confirm the models band the missing values explicitly

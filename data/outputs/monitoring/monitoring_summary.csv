@@ -1,0 +1,5 @@
+model,measure,value,status
+origination scorecard,"score PSI, worst quarter 2020Q3",0.1315,amber
+12-month PD,PD PSI at 2026-06,0.0534,green
+12-month PD,calibration: dates flagged,26.0,see chart
+lifetime PD,backtests outside 95% interval,12.0,see table

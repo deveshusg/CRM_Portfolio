@@ -1,0 +1,17 @@
+id,model,area,finding,evidence,severity,action
+L-P1,lifetime PD,production chain,Production chain (latest 36 months) is not backtested,production / validated 360-month PD for current loans: 2.76x,low,Backtest the production chain's 12-month predictions in monitoring (6.01) as outcomes arrive
+L-02,lifetime PD,tests,Backtest intervals treat overlapping loan starts as independent,"a loan contributes a start in every month, so the effective sample is smaller",low,"Use one start per loan per year, or a loan-level bootstrap"
+L-03,lifetime PD,backtest,Chain under-predicts defaults from 2 30 dpd at every horizon,"observed/predicted [2.34, 3.12, 3.08]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+L-04,lifetime PD,backtest,Chain under-predicts defaults from 5 forbearance at every horizon,"observed/predicted [2.22, 2.88, 3.15]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+L-05,scenarios,macro link,hpi_growth has the wrong sign and was set to 0,"coefficient +0.0973, p = 0.00959",medium,Re-estimate with seasoning and vintage controls; until then the channel is carried by the overlay
+L-06,scenarios,overlay,Overlay is 26% of the model lifetime PD,scenario inputs outside the fitted range are capped in the model,high,Book the overlay as a post-model adjustment in ECL and disclose it
+L-07,lifetime PD,tests,backtest 1 current at 12 months is red,value 0.000163,high,Investigate
+L-08,lifetime PD,tests,backtest 1 current at 24 months is red,value 0.000342,high,Investigate
+L-09,lifetime PD,tests,backtest 1 current at 36 months is amber,value 0.013884,medium,Investigate
+L-10,lifetime PD,tests,backtest 2 30 dpd at 12 months is red,value 0.0,high,Investigate
+L-11,lifetime PD,tests,backtest 2 30 dpd at 24 months is red,value 0.0,high,Investigate
+L-12,lifetime PD,tests,backtest 2 30 dpd at 36 months is red,value 0.0,high,Investigate
+L-13,lifetime PD,tests,backtest 5 forbearance at 12 months is red,value 0.0,high,Investigate
+L-14,lifetime PD,tests,backtest 5 forbearance at 24 months is red,value 0.0,high,Investigate
+L-15,lifetime PD,tests,backtest 5 forbearance at 36 months is red,value 0.0,high,Investigate
+L-16,lifetime PD,horizon,71% of lifetime PD lies beyond the tested 36 months,100% of balance has longer to run,medium,Run a sensitivity on long-horizon transition rates

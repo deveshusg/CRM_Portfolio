@@ -1,0 +1,6 @@
+id,model,area,finding,evidence,severity,action
+LGD-01,LGD,validation,P(loss) differs by LTV band,chi2=131.940; p=2.237e-29,high,Recalibrate or add a justified adjustment before ECL use
+LGD-02,LGD,validation,LGL calibration 2: 81-100,p=0.002007; predicted 19.1%; realised 32.4%,medium,Investigate and document a control or limitation
+LGD-03,LGD,validation,LGL calibration 3: >100,p=0.01765; predicted 38.8%; realised 20.8%,medium,Investigate and document a control or limitation
+LGD-04,LGD,validation,LGL band sample train 3: >100,8,medium,Investigate and document a control or limitation
+LGD-05,LGD,validation,LGL band sample test 3: >100,7,medium,Investigate and document a control or limitation

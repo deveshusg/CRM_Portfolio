@@ -1,0 +1,5 @@
+check,expected,actual,passed
+test inputs complete,unique keys; 0 missing,3079743 keys; 0 missing,True
+weighted PD coverage,0 missing,0,True
+model-PD live stage reproduction,0,0,True
+saved tables,"['capture', 'findings', 'forward_staging', 'rating', 'sensitivity', 'stability', 'tests', 'vintage_ratio']","['capture', 'findings', 'forward_staging', 'rating', 'sensitivity', 'stability', 'tests', 'vintage_ratio']",True

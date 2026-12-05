@@ -1,0 +1,13 @@
+characteristic,iv,strength,kept
+fico_band,0.747947701770826,very strong: check over-prediction,True
+borrowers_band,0.20037680359794263,medium,True
+dti_band,0.15231705641756121,medium,True
+ltv_band,0.13864535749181098,medium,True
+mi_band,0.055758197499404534,weak,True
+upb_band,0.03736118376887128,weak,True
+first_time_homebuyer,0.030418365833834206,weak,True
+loan_purpose,0.01436696067925888,not predictive,False
+occupancy_status,0.010587251823464977,not predictive,False
+property_type,0.0028305280701680516,not predictive,False
+channel,0.0021048985553392633,not predictive,False
+units_band,6.0509543498972023e-05,not predictive,False

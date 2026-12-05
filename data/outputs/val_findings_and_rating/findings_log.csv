@@ -1,0 +1,50 @@
+notebook,topic,id,model,area,finding,evidence,severity,action
+5.02 scorecard,scorecard,S-04,origination scorecard,tests,calibration by band (Jeffreys) is red on test,value 0.0,high,Investigate and recalibrate or redevelop the affected part
+5.03 12-month PD,pd_12m,P-01,12-month PD,tests,Jeffreys per decile is red on test,value 0.0,high,Investigate; recalibrate the intercept or refit
+5.03 12-month PD,pd_12m,P-02,12-month PD,tests,Hosmer-Lemeshow is red on test,value 0.0,high,Investigate; recalibrate the intercept or refit
+5.03 12-month PD,pd_12m,P-03,12-month PD,tests,calibration-in-the-large per quarter is red on test,value 10 of 10 flagged,high,Investigate; recalibrate the intercept or refit
+5.03 12-month PD,pd_12m,P-04,12-month PD,tests,PSI eltv_band is red on test,value 0.3733,high,Investigate; recalibrate the intercept or refit
+5.03 12-month PD,pd_12m,P-05,12-month PD,tests,PSI mob_band is red on test,value 0.9746,high,Investigate; recalibrate the intercept or refit
+5.04 lifetime PD,pd_lifetime,L-02,lifetime PD,backtest,Chain under-predicts defaults from 1 current at every horizon,"observed/predicted [1.18, 1.21, 1.21]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+5.04 lifetime PD,pd_lifetime,L-03,lifetime PD,backtest,Chain under-predicts defaults from 2 30 dpd at every horizon,"observed/predicted [2.73, 3.56, 3.59]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+5.04 lifetime PD,pd_lifetime,L-04,lifetime PD,backtest,Chain under-predicts defaults from 3 60 dpd at every horizon,"observed/predicted [1.18, 1.34, 1.37]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+5.04 lifetime PD,pd_lifetime,L-05,lifetime PD,backtest,Chain under-predicts defaults from 5 forbearance at every horizon,"observed/predicted [2.77, 3.14, 3.24]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+5.04 lifetime PD,pd_lifetime,L-06,scenarios,overlay,Overlay is 83% of the model lifetime PD,scenario inputs outside the fitted range are capped in the model,high,Book the overlay as a post-model adjustment in ECL and disclose it
+5.04 lifetime PD,pd_lifetime,L-07,lifetime PD,tests,backtest 1 current at 12 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-08,lifetime PD,tests,backtest 1 current at 24 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-09,lifetime PD,tests,backtest 1 current at 36 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-10,lifetime PD,tests,backtest 2 30 dpd at 12 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-11,lifetime PD,tests,backtest 2 30 dpd at 24 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-12,lifetime PD,tests,backtest 2 30 dpd at 36 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-13,lifetime PD,tests,backtest 3 60 dpd at 12 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-14,lifetime PD,tests,backtest 3 60 dpd at 24 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-15,lifetime PD,tests,backtest 3 60 dpd at 36 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-16,lifetime PD,tests,backtest 5 forbearance at 12 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-17,lifetime PD,tests,backtest 5 forbearance at 24 months is red,value 0.0,high,Investigate
+5.04 lifetime PD,pd_lifetime,L-18,lifetime PD,tests,backtest 5 forbearance at 36 months is red,value 0.0,high,Investigate
+5.05 LGD,lgd,LGD-01,LGD,validation,P(loss) differs by LTV band,chi2=131.940; p=2.237e-29,high,Recalibrate or add a justified adjustment before ECL use
+5.06 EAD,ead,EAD-02,EAD,validation,A: schedule bias at 12m,+14.20%; MAE 16.34%,high,Correct or recalibrate EAD before ECL use
+5.06 EAD,ead,EAD-03,EAD,validation,A: schedule bias at 24m,+20.38%; MAE 23.95%,high,Correct or recalibrate EAD before ECL use
+5.06 EAD,ead,EAD-04,EAD,validation,A: schedule bias at 36m,+73.40%; MAE 78.57%,high,Correct or recalibrate EAD before ECL use
+5.06 EAD,ead,EAD-05,EAD,validation,B: schedule x uplift bias at 12m,+15.42%; MAE 16.35%,high,Correct or recalibrate EAD before ECL use
+5.06 EAD,ead,EAD-06,EAD,validation,B: schedule x uplift bias at 24m,+22.65%; MAE 24.48%,high,Correct or recalibrate EAD before ECL use
+5.06 EAD,ead,EAD-07,EAD,validation,B: schedule x uplift bias at 36m,+77.30%; MAE 80.39%,high,Correct or recalibrate EAD before ECL use
+5.07 staging,staging_sicr,SICR-02,staging SICR,origination PD conversion,origination PD conversion breached the prespecified threshold,model 0.501; empirical 0.370,high,Investigate and recalibrate or document a compensating control.
+5.08 ECL,ecl_and_scenarios,ECL-01,ECL and scenarios,movement signs,movement signs breached the prespecified threshold,2 wrong 1?2; 0 wrong 2?1; 0 wrong exits,high,Investigate the discrepancy and correct the model or control.
+5.08 ECL,ecl_and_scenarios,ECL-02,ECL and scenarios,uncapped overlay,uncapped overlay breached the prespecified threshold,"$10,934,960.91 (45.5%)",high,"Include a separately approved post-model overlay in the allowance, or document why it is excluded."
+5.01 scope and data,scope_and_data,D-02,all,data quality,estimated_ltv complete for only 91.7% of months,"threshold green >= 95%, red < 90%",medium,Confirm the models band the missing values explicitly
+5.02 scorecard,scorecard,S-05,origination scorecard,tests,PSI dti_band is amber on test,value 0.1778,medium,Investigate and recalibrate or redevelop the affected part
+5.02 scorecard,scorecard,S-06,origination scorecard,tests,PSI upb_band is amber on test,value 0.2175,medium,Investigate and recalibrate or redevelop the affected part
+5.04 lifetime PD,pd_lifetime,L-19,lifetime PD,horizon,61% of lifetime PD lies beyond the tested 36 months,100% of balance has longer to run,medium,Run a sensitivity on long-horizon transition rates
+5.05 LGD,lgd,LGD-02,LGD,validation,LGL calibration 2: 81-100,p=0.002007; predicted 19.1%; realised 32.4%,medium,Investigate and document a control or limitation
+5.05 LGD,lgd,LGD-03,LGD,validation,LGL calibration 3: >100,p=0.01765; predicted 38.8%; realised 20.8%,medium,Investigate and document a control or limitation
+5.05 LGD,lgd,LGD-04,LGD,validation,LGL band sample train 3: >100,8,medium,Investigate and document a control or limitation
+5.05 LGD,lgd,LGD-05,LGD,validation,LGL band sample test 3: >100,7,medium,Investigate and document a control or limitation
+5.06 EAD,ead,EAD-01,EAD,validation,zero-rate annuity guard,0 zero-rate rows; build formula unguarded,medium,Document limitation and add a control or fix
+5.07 staging,staging_sicr,SICR-01,staging SICR,forward-looking staging,forward-looking staging breached the prespecified threshold,loans 7.6%; balance 7.4%,medium,Investigate and recalibrate or document a compensating control.
+5.07 staging,staging_sicr,SICR-03,staging SICR,assumption,Constant-hazard conversion overstates origination 12-month PD and suppresses quantitative SICR,0.501 vs 0.370,medium,Estimate an empirical 12-month origination PD.
+5.01 scope and data,scope_and_data,D-01,all,default definition,"Cure rule (3 clean months) reviewed by reading the code, not re-derived",episodes and cures come from 1_data/01; only first default months were recounted,low,Re-derive cures in the next validation cycle
+5.02 scorecard,scorecard,S-01,origination scorecard,variables,woe_mi_band not significant (p = 0.138),coefficient -0.336,low,Drop the variable or state the business reason to keep it
+5.02 scorecard,scorecard,S-02,origination scorecard,variables,woe_upb_band not significant (p = 0.843),coefficient -0.046,low,Drop the variable or state the business reason to keep it
+5.02 scorecard,scorecard,S-03,origination scorecard,variables,fico_band IV 0.76 above 0.5,"IV above 0.5: check for over-prediction (Siddiqi 2017, p. 185)",low,Show the characteristic's share of the score range in the points table; confirm no post-origination data enters it
+5.04 lifetime PD,pd_lifetime,L-01,lifetime PD,tests,Backtest intervals treat overlapping loan starts as independent,"a loan contributes a start in every month, so the effective sample is smaller",low,"Use one start per loan per year, or a loan-level bootstrap"

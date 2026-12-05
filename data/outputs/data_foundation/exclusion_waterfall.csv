@@ -1,0 +1,13 @@
+model,step,loans
+all,1 raw loans,19235586.0
+all,2 sampled,577065.0
+scorecard,3 vintage in a window,273570.0
+scorecard,4 first seen MOB <= 2,270858.0
+scorecard,5 first payment within 5 months,270432.0
+scorecard,6 24 months observed,267975.0
+pd_12m,3 live snapshot in a window,534833.0
+pd_12m,4 MOB >= 6,499705.0
+pd_12m,5 12 months observed,499705.0
+lifetime,3 transitions in a window,573926.0
+lgd,3 loss event with disclosed loss,478.0
+ecl,3 live at T,343769.0

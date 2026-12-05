@@ -1,0 +1,6 @@
+id,model,area,finding,evidence,severity,action
+S-01,origination scorecard,data,No out-of-time test sample,no scored loans in the test window,high,Rerun on full data; out-of-time evidence is required before use
+S-02,origination scorecard,variables,fico_band IV 1.27 above 0.5,"IV above 0.5: check for over-prediction (Siddiqi 2017, p. 185)",low,Show the characteristic's share of the score range in the points table; confirm no post-origination data enters it
+S-03,origination scorecard,variables,"VIF taken from the build, not recomputed",the WOE design matrix is not saved by 3.01,low,Save the fit-sample WOE columns so validation can recompute VIF
+S-04,origination scorecard,tests,Gini decline vs fit is amber on holdout,value 0.1736,medium,Investigate and recalibrate or redevelop the affected part
+S-05,origination scorecard,tests,calibration by band (Jeffreys) is amber on holdout,value 0.0393,medium,Investigate and recalibrate or redevelop the affected part

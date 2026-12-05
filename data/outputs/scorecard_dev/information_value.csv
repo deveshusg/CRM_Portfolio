@@ -1,13 +1,13 @@
 characteristic,iv,strength,kept
-fico_band,1.2490938239546538,suspicious: check for leakage,True
-dti_band,0.43566315114217824,strong,True
-borrowers_band,0.24358064851607075,medium,True
-ltv_band,0.21575384492269634,medium,True
-upb_band,0.11499533769824526,medium,True
-mi_band,0.0814240804126462,weak,True
-first_time_homebuyer,0.04710999842990219,weak,True
-occupancy_status,0.032267744908993756,weak,True
-property_type,0.016600894831084134,not predictive,False
-loan_purpose,0.015427376344880759,not predictive,False
-units_band,0.010329136259554747,not predictive,False
-channel,0.0044191906975423415,not predictive,False
+fico_band,1.2699547479941313,very strong: check over-prediction,True
+dti_band,0.36016224400805996,strong,True
+borrowers_band,0.26175078664774476,medium,True
+ltv_band,0.24712799117650838,medium,True
+upb_band,0.10251917397767887,medium,True
+first_time_homebuyer,0.08721911903402729,weak,True
+mi_band,0.08466805055319948,weak,True
+occupancy_status,0.032673202592605366,weak,True
+loan_purpose,0.02876908923249173,weak,True
+units_band,0.008382991485188465,not predictive,False
+property_type,0.0008624005793242983,not predictive,False
+channel,0.0003165645785157638,not predictive,False

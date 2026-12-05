@@ -1,0 +1,7 @@
+check,expected,actual,passed
+episode coverage,10425,"10425 rows, 10425 distinct",True
+flat P(loss) reproduction,0.087965791081,"(0.08796579108124618, 0.08796579108124618)",True
+all-event discounted LGL,<= 1e-09,0.00e+00,True
+loss-event coverage,478,478,True
+valid calibration p-values,0,0,True
+saved tables,"['discount_cases', 'findings', 'lgl_calibration', 'loss_probability_by_band', 'outcomes', 'rating', 'tests']","['discount_cases', 'findings', 'lgl_calibration', 'loss_probability_by_band', 'outcomes', 'rating', 'tests']",True

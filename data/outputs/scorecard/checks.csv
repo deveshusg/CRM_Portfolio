@@ -1,0 +1,6 @@
+check,expected,actual,passed
+test vintages after fit vintages,test exists and is later,19Q4 / 22Q1,True
+all coefficients negative,0,0,True
+mean PD = bad rate on fit,gap < 1e-6,0.00e+00,True
+points table reproduces score,<= 2.0,1.54,True
+saved tables,"['calibration_by_band', 'coefficients', 'gini', 'model_choice', 'points_table', 'run_info', 'scored_loans', 'vif', 'woe_table']","['calibration_by_band', 'coefficients', 'gini', 'model_choice', 'points_table', 'run_info', 'scored_loans', 'vif', 'woe_table']",True

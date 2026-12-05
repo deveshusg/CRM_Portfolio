@@ -1,0 +1,4 @@
+check,expected,actual,passed
+bootstrap usable,True,True,True
+bands cover all loans,268360,268360,True
+saved tables,"['calibration_bands', 'discrimination', 'findings', 'rating', 'stability', 'tests']","['calibration_bands', 'discrimination', 'findings', 'rating', 'stability', 'tests']",True

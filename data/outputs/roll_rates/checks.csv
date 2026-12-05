@@ -1,0 +1,6 @@
+check,expected,actual,passed
+matrix rows sum to 1,0,0,True
+no moves out of exits or XX,0,0,True
+monthly counts = matrix counts,25845882,25845882,True
+one outcome per forbearance entry,29372,29372,True
+saved tables,"['forbearance_flows', 'roll_and_cure_rates', 'run_info', 'transition_counts_monthly', 'transition_matrix']","['forbearance_flows', 'roll_and_cure_rates', 'run_info', 'transition_counts_monthly', 'transition_matrix']",True

@@ -1,0 +1,34 @@
+check,expected,actual,passed
+raw files complete,"84 files = 42 orig + 42 perf, 0 missing quarters, 0 empty","84 files = 42 orig + 42 perf, 0 missing quarters, 0 empty",True
+field count on first line,0,0,True
+sample is reproducible,0,0,True
+sample = round(3% x raw) per quarter,0,0,True
+total sample = 3% of raw loans,577065,577065,True
+ecl test inside window,data inside 2026-06 to 2026-06,2026-06 to 2026-06,True
+ecl train inside window,data inside 2026-05 to 2026-05,2026-05 to 2026-05,True
+lgd test inside window,data inside 2023-01 to 2026-03,2023-01 to 2026-03,True
+lgd train inside window,data inside 2016-01 to 2022-12,2017-08 to 2022-12,True
+lifetime test inside window,data inside 2023-01 to 2026-06,2023-01 to 2026-06,True
+lifetime train inside window,data inside 2016-01 to 2022-12,2016-02 to 2022-12,True
+pd_12m test inside window,data inside 2023-03 to 2025-06,2023-03 to 2025-06,True
+pd_12m train inside window,data inside 2017-03 to 2021-06,2017-03 to 2021-06,True
+scorecard test inside window,data inside 2022-01 to 2024-06,2022-01 to 2024-04,True
+scorecard train inside window,data inside 2016-01 to 2019-12,2016-01 to 2019-10,True
+ecl test covers window,within 3 months of both ends,0 / 0,True
+ecl train covers window,within 3 months of both ends,0 / 0,True
+lifetime test covers window,within 3 months of both ends,0 / 0,True
+lifetime train covers window,within 3 months of both ends,1 / 0,True
+pd_12m test covers window,within 3 months of both ends,0 / 0,True
+pd_12m train covers window,within 3 months of both ends,0 / 0,True
+scorecard test covers window,within 3 months of both ends,0 / 2,True
+scorecard train covers window,within 3 months of both ends,0 / 2,True
+scorecard embargo,last train label < first test observation,last train vintage 2019-10 vs first test vintage 2022-01 (27 months apart; last train label 2022-02),True
+pd_12m embargo,last train label < first test observation,last train label 2022-06 vs first test observation 2023-03,True
+lifetime embargo,last train label < first test observation,last train label 2022-12 vs first test observation 2023-01,True
+lgd embargo,last train label < first test observation,last train label 2022-12 vs first test observation 2023-01,True
+performance windows end by T,0,0,True
+scorecard first seen MOB <= 2,0,0,True
+12-month PD MOB >= 6,0,0,True
+no duplicate loan-months,0,0,True
+every sampled loan has history,0,0,True
+saved tables,"['default_episodes', 'loan_months', 'loans', 'raw_quarter_totals', 'run_info', 'windows']","['default_episodes', 'loan_months', 'loans', 'raw_quarter_totals', 'run_info', 'windows']",True

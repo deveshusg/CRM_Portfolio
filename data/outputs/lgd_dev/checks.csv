@@ -3,4 +3,5 @@ one outcome per episode,1132,1132,True
 loss event fields valid,0 / 0 / 0,0 / 0 / 0,True
 actual loss = sum of parts,0,0,True
 LGD windows respected,"0, train < test","0, 2022-12 < 2023-02",True
+every LTV band has a valid LGD,3 of 3,3 of 3,True
 saved tables,"['episode_outcomes', 'lgd_by_band', 'lgd_test', 'loss_events', 'run_info']","['episode_outcomes', 'lgd_by_band', 'lgd_test', 'loss_events', 'run_info']",True

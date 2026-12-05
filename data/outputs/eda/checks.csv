@@ -1,0 +1,22 @@
+check,expected,actual,passed
+loans rows carried over,577065,577065,True
+loan_months rows carried over,26441967,26441967,True
+default_episodes rows carried over,10425,10425,True
+default months carried over,51293,51293,True
+credit_score cleaning,111,111,True
+orig_ltv cleaning,3,3,True
+orig_cltv cleaning,6,6,True
+orig_dti cleaning,4304,4304,True
+mi_pct cleaning,0,0,True
+number_of_units cleaning,0,0,True
+number_of_borrowers cleaning,0,0,True
+vantage_score_4 cleaning,577059,577059,True
+first_time_homebuyer cleaning,1,1,True
+occupancy_status cleaning,0,0,True
+channel cleaning,0,0,True
+loan_purpose cleaning,0,0,True
+property_type cleaning,0,0,True
+property_valuation_method cleaning,176289,176289,True
+band coverage,0,0,True
+24-month window ends by T,0,0,True
+saved tables,"['default_episodes', 'default_rate_by_band', 'loan_months', 'loans', 'raw_quarter_totals', 'run_info', 'windows']","['default_episodes', 'default_rate_by_band', 'loan_months', 'loans', 'raw_quarter_totals', 'run_info', 'windows']",True
