@@ -164,7 +164,7 @@ which the notebook reads from the data (T = June 2026).
 > 1. checks that all the raw Freddie Mac files are there,
 > 2. draws a 3% random sample of loans and keeps each sampled loan's full monthly history,
 > 3. marks every month as default, forbearance or clean, and groups default months into **default episodes**,
-> 4. sets the observation and performance windows for each model and proves the cut matches PLAN.md,
+> 4. sets the observation and performance windows for each model and proves the cut matches the design rules,
 > 5. saves everything to `data_foundation.duckdb`, which every later notebook reads.
 
 #### Cell 2 · code
@@ -256,13 +256,13 @@ RUN_EXTRACTION = True  # extracts only quarters whose text files are missing
 SAMPLE_PCT = 3
 RANDOM_SEED = 0.2016  # DuckDB's setseed() takes a number between -1 and 1
 
-# Default definition (PLAN.md)
+# Default definition (design rule)
 DEFAULT_DPD = 3                                # delinquency status 03 = 90-119 days past due
 DEFAULT_ZB_CODES = "('02', '03', '09', '15')"  # zero-balance codes that are credit-loss events
 FORBEARANCE_CODES = "('F', 'R', 'T')"          # borrower assistance plan: forbearance, repayment, trial
 CURE_MONTHS = 3                                # clean months in a row that end a default
 
-# Windows (PLAN.md)
+# Windows (design rule)
 SCORECARD_TRAIN_START, SCORECARD_TRAIN_END = "2016-01-01", "2019-12-01"
 SCORECARD_EXCLUDED_START, SCORECARD_EXCLUDED_END = "2020-01-01", "2021-12-01"
 SCORECARD_TEST_START = "2022-01-01"
@@ -291,7 +291,7 @@ check_results = []  # every check below adds one row: check, expected, actual, p
   `FORBEARANCE_CODES` are the Borrower Assistance Plan codes F/R/T. `CURE_MONTHS = 3` is the probation period.
 - **Windows.** The scorecard trains on 2016–2019 vintages and tests on 2022+ vintages, leaving out 2020–21 (refinance boom +
   forbearance: an unusual population). The 12-month PD trains on quarter-end snapshots March 2017–June 2021 and tests from March 2023.
-  Lifetime PD and LGD train up to December 2022 and test from January 2023. These were fixed in PLAN.md before looking at results.
+  Lifetime PD and LGD train up to December 2022 and test from January 2023. These were fixed in the project design before looking at results.
 - `SCORECARD_MAX_FIRST_MOB = 2`: a loan enters the scorecard only if we see it from (almost) day one; otherwise early defaults could
   be missing. `PD12_MIN_MOB = 6`: behavioural PD needs at least 6 months of payment history.
 - `MAX_FIRST_PAYMENT_GAP = 5` and `REPORTING_LAG_MONTHS = 6` were added after the first full run (DEC-015): a handful of loans were
@@ -308,7 +308,7 @@ check_results = []  # every check below adds one row: check, expected, actual, p
 > - `orig_YYYYQn.txt`: one row per loan, with what was known when the loan was made (credit score, LTV, DTI, balance, rate, ...);
 > - `perf_YYYYQn.txt`: one row per loan per month, with what happened afterwards (balance, days past due, payoff or loss).
 >
-> PLAN.md covers 42 quarters, 2016Q1 to 2026Q2, so we expect 84 files.
+> The project covers 42 quarters, 2016Q1 to 2026Q2, so we expect 84 files.
 
 **Explained.** Why two files: the **origination** file is the application form (what the underwriter knew), the **performance** file is the
 servicing tape (what happened afterwards). Keeping them separate is also what protects the scorecard from leakage: the scorecard may
@@ -996,18 +996,18 @@ Quarters whose sample size is off target: expected 0, got 0
 
 #### Cell 45 · markdown
 
-> Check: the total sample equals 3% of all raw loans (PLAN.md's 300,000-450,000 was an estimate made before the data was in).
+> Check: the total sample equals 3% of all raw loans (the early design estimate of 300,000-450,000 was made before the data was in).
 
 #### Cell 46 · code
 
 ```python
-# Check: the total sample equals 3% of all raw loans (PLAN.md's 300,000-450,000 was an estimate made before the data was in)
+# Check: the total sample equals 3% of all raw loans (the early design estimate of 300,000-450,000 was made before the data was in)
 total_sample = int(quarter_totals["sample_loans"].sum())
 total_target = int(quarter_totals["target"].sum())
 in_range = total_sample == total_target
 
 print(f"Sampled loans: expected {total_target:,} (3% of {int(quarter_totals['raw_loans'].sum()):,} raw), got {total_sample:,}"
-      f" (PLAN.md's early estimate was 300,000-450,000)")
+      f" (the early design estimate was 300,000-450,000)")
 check_results.append(["total sample = 3% of raw loans", total_target, total_sample, in_range])
 assert in_range, "Total sample is not 3% of the raw loans"
 ```
@@ -1019,7 +1019,7 @@ Sampled loans: expected 577,065 (3% of 19,235,586 raw), got 577,065 (PLAN.md's e
 ```
 </details>
 
-**Explained.** The total check. PLAN.md had guessed 300–450k sampled loans before the data was in; the real 3% is 577,065 because the 2020–21
+**Explained.** The total check. The early design had guessed 300–450k sampled loans before the data was in; the real 3% is 577,065 because the 2020–21
 refinance wave tripled origination volumes. The check was changed (DEC-015) to compare against what 3% actually is rather than a
 stale estimate. This is a good example of a rule: checks test *definitions*, not guesses.
 
@@ -1090,7 +1090,7 @@ every performance row past it. **26,441,967** loan-months kept, about 16 minutes
 > ### T: the last month in the data
 >
 > All windows are set relative to **T**, the last reporting month in the files. We read it from the data, never type it in.
-> PLAN.md expected mid-2026; Freddie's July 2026 release notes mention March 2026.
+> The design expected mid-2026; Freddie's July 2026 release notes mention March 2026.
 
 **Explained.** Never type T: read it. If Freddie publishes a new quarter, every window moves automatically.
 
@@ -1119,7 +1119,7 @@ T (last reporting month): 2026-06
 
 > ## 4. Default, forbearance and clean months
 >
-> Each month of each loan gets three yes/no flags. The rules come straight from PLAN.md and Freddie's user guide:
+> Each month of each loan gets three yes/no flags. The rules come straight from the project design and Freddie's user guide:
 >
 > | Flag | Rule |
 > | --- | --- |
@@ -2357,7 +2357,7 @@ plt.show()
 >
 > **Check 1: every window holds data, and every observation falls inside its window.**
 
-**Explained.** Section 11 turns the plan into executable checks. If the data or the code ever drift from PLAN.md, the notebook stops.
+**Explained.** Section 11 turns the plan into executable checks. If the data or the code ever drift from the design rules, the notebook stops.
 
 #### Cell 114 · code
 
@@ -6130,7 +6130,7 @@ OUTPUT_FOLDER = PROJECT / "data/outputs/scorecard"
 
 HOLDOUT_PCT = 30          # share of the training window kept aside as an in-time holdout
 RANDOM_SEED = 0.2016      # DuckDB setseed() for the holdout draw
-MAX_FIRST_MOB = 2         # loans must be first seen by month on book 2 (PLAN.md)
+MAX_FIRST_MOB = 2         # loans must be first seen by month on book 2 (design rule)
 MAX_FIRST_PAYMENT_GAP = 5 # first payment at most 5 months after the start of the origination quarter (as in 1.01)
 
 MIN_IV = 0.02             # characteristics below this IV are dropped (Siddiqi: < 0.02 not predictive)
@@ -7736,7 +7736,7 @@ TMP_DB_FILE = PROJECT / "data/db/pd_12m.tmp.duckdb"
 OUTPUT_FOLDER = PROJECT / "data/outputs/pd_12m"
 
 HORIZON = 12             # months ahead the PD covers
-MIN_MOB = 6              # behavioural PD starts at 6 months on book (PLAN.md)
+MIN_MOB = 6              # behavioural PD starts at 6 months on book (design rule)
 LOOKBACK = 12            # months of payment history summarised at each snapshot
 BOOTSTRAP_RESAMPLES = 200
 BOOTSTRAP_MAX_ROWS = 200_000  # each resample draws at most this many snapshots (keeps the full run fast)
@@ -7750,7 +7750,7 @@ check_results = []  # every check below adds one row: check, expected, actual, p
 ```
 
 **Explained.** - `HORIZON = 12`: the PD covers the next 12 months.
-- `MIN_MOB = 6`: at least 6 months of history before a behavioural score makes sense (PLAN.md).
+- `MIN_MOB = 6`: at least 6 months of history before a behavioural score makes sense (design rule).
 - `LOOKBACK = 12`: payment history summarised over the last 12 reported months.
 - `BOOTSTRAP_RESAMPLES = 200`, `BOOTSTRAP_MAX_ROWS = 200_000`: a lighter bootstrap than the scorecard's, because there are millions
   of snapshots (see cell 34 for why it is still fair).
@@ -8932,7 +8932,7 @@ TMP_DB_FILE = PROJECT / "data/db/pd_lifetime.tmp.duckdb"
 OUTPUT_FOLDER = PROJECT / "data/outputs/pd_lifetime"
 
 MAX_MONTHS = 480                      # longest horizon chained (40 years covers every 30-year mortgage)
-BACKTEST_HORIZONS = [12, 24, 36]      # months; PLAN.md
+BACKTEST_HORIZONS = [12, 24, 36]      # months (design rule)
 PRODUCTION_MONTHS = 36                # the production chain is refit on the latest 36 months of moves
 STATES = ["1 current", "2 30 dpd", "3 60 dpd", "5 forbearance", "4 90+ dpd", "7 loss event", "6 prepaid", "8 other exit"]
 START_STATES = ["1 current", "2 30 dpd", "3 60 dpd", "5 forbearance"]  # states a performing loan can be in
@@ -10067,7 +10067,7 @@ DB_FILE = PROJECT / "data/db/scenarios.duckdb"
 TMP_DB_FILE = PROJECT / "data/db/scenarios.tmp.duckdb"
 OUTPUT_FOLDER = PROJECT / "data/outputs/scenarios"
 
-UNEMPLOYMENT_LAG, HPI_LAG = 1, 3          # months before a month's figure is published (PLAN.md)
+UNEMPLOYMENT_LAG, HPI_LAG = 1, 3          # months before a month's figure is published (design rule)
 RELIEF_START, RELIEF_END = "2020-04-01", "2021-12-01"  # COVID forbearance: left out of the fit, shown separately
 SHOCK_MONTHS, REVERSION_MONTHS, PATH_MONTHS = 12, 24, 36
 
