@@ -1,5 +1,0 @@
-id,model,area,finding,evidence,severity,action
-EAD-01,EAD,validation,zero-rate annuity guard,0 zero-rate rows; build formula unguarded,medium,Document limitation and add a control or fix
-EAD-02,EAD,validation,B: schedule x uplift bias at 24m,+3.05%; MAE 6.79%,medium,Document limitation and add a control or fix
-EAD-03,EAD,validation,B: schedule x uplift bias at 36m,+3.51%; MAE 8.66%,medium,Document limitation and add a control or fix
-EAD-04,EAD,validation,method choice stable under MAE,bias A: schedule; MAE B: schedule x uplift,medium,Document limitation and add a control or fix

@@ -1,6 +1,6 @@
 check,expected,actual,passed
 snapshot rules,0 / 0 / 0,0 / 0 / 0,True
-embargo,last train label < first test snapshot,2022-06 / 2023-03,True
-mean PD = default rate on train,gap < 1e-6,8.67e-19,True
+embargo,train label & recal < first test,2022-06 / 2022-12 / 2023-03,True
+mean PD = default rate (train raw & recal),gaps < 1e-6,8.67e-19 / 7.48e-16,True
 live book PDs valid,0,0,True
 saved tables,"['calibration_by_pd_band', 'coefficients', 'gini', 'observed_vs_predicted', 'run_info', 'scored_snapshots']","['calibration_by_pd_band', 'coefficients', 'gini', 'observed_vs_predicted', 'run_info', 'scored_snapshots']",True

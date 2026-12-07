@@ -19,4 +19,5 @@ property_type cleaning,0,0,True
 property_valuation_method cleaning,176289,176289,True
 band coverage,0,0,True
 24-month window ends by T,0,0,True
+60-month label consistent,0 / 0,0 / 0,True
 saved tables,"['default_episodes', 'default_rate_by_band', 'loan_months', 'loans', 'raw_quarter_totals', 'run_info', 'windows']","['default_episodes', 'default_rate_by_band', 'loan_months', 'loans', 'raw_quarter_totals', 'run_info', 'windows']",True

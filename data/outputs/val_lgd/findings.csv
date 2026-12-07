@@ -1,6 +1,7 @@
 id,model,area,finding,evidence,severity,action
-LGD-01,LGD,validation,P(loss) differs by LTV band,chi2=131.940; p=2.237e-29,high,Recalibrate or add a justified adjustment before ECL use
-LGD-02,LGD,validation,LGL calibration 2: 81-100,p=0.002007; predicted 19.1%; realised 32.4%,medium,Investigate and document a control or limitation
-LGD-03,LGD,validation,LGL calibration 3: >100,p=0.01765; predicted 38.8%; realised 20.8%,medium,Investigate and document a control or limitation
+LGD-01,LGD,validation,LGL calibration 1: <=80,p=4.756e-05; predicted 16.9%; realised 21.4%,high,Recalibrate or add a justified adjustment before ECL use
+LGD-02,LGD,validation,LGL calibration 2: 81-100,p=0.0003645; predicted 16.9%; realised 24.0%,high,Recalibrate or add a justified adjustment before ECL use
+LGD-03,LGD,validation,LGL calibration 3: >100,p=0.03001; predicted 36.5%; realised 15.4%,medium,Investigate and document a control or limitation
 LGD-04,LGD,validation,LGL band sample train 3: >100,8,medium,Investigate and document a control or limitation
 LGD-05,LGD,validation,LGL band sample test 3: >100,7,medium,Investigate and document a control or limitation
+LGD-06,LGD,validation,test dollar loss backtest,"predicted $11,258,436; realised $14,105,651; error 25.3%",high,Recalibrate or add a justified adjustment before ECL use

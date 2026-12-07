@@ -1,7 +1,8 @@
 id,model,area,finding,evidence,severity,action
-S-01,origination scorecard,variables,woe_mi_band not significant (p = 0.138),coefficient -0.336,low,Drop the variable or state the business reason to keep it
-S-02,origination scorecard,variables,woe_upb_band not significant (p = 0.843),coefficient -0.046,low,Drop the variable or state the business reason to keep it
-S-03,origination scorecard,variables,fico_band IV 0.76 above 0.5,"IV above 0.5: check for over-prediction (Siddiqi 2017, p. 185)",low,Show the characteristic's share of the score range in the points table; confirm no post-origination data enters it
-S-04,origination scorecard,tests,calibration by band (Jeffreys) is red on test,value 0.0,high,Investigate and recalibrate or redevelop the affected part
-S-05,origination scorecard,tests,PSI dti_band is amber on test,value 0.1778,medium,Investigate and recalibrate or redevelop the affected part
-S-06,origination scorecard,tests,PSI upb_band is amber on test,value 0.2175,medium,Investigate and recalibrate or redevelop the affected part
+S-01,origination scorecard,variables,woe_mi_band not significant (p = 0.073),coefficient -0.333,low,Drop the variable or state the business reason to keep it
+S-02,origination scorecard,variables,fico_band IV 0.93 above 0.5,"IV above 0.5: check for over-prediction (Siddiqi 2017, p. 185)",low,Show the characteristic's share of the score range in the points table; confirm no post-origination data enters it
+S-03,origination scorecard,variables,"VIF taken from the build, not recomputed",the WOE design matrix is not saved by 3.01,low,Save the fit-sample WOE columns so validation can recompute VIF
+S-04,origination scorecard,estimand,Payoff-censored 60m default rate is up to 2.16x unconditional CIF,Early-payoff competing risk affects the 60m SICR origination reference,low,Disclose competing-risk sensitivity alongside unconditional SICR reference
+S-05,origination scorecard,tests,Gini decline vs fit is amber on test,value 0.1507,medium,Investigate and recalibrate or redevelop the affected part
+S-06,origination scorecard,tests,calibration by band (Jeffreys) is amber on test (full cohort),value 0.00205,medium,Investigate and recalibrate or redevelop the affected part
+S-07,origination scorecard,tests,PSI dti_band is amber on test,value 0.1186,medium,Investigate and recalibrate or redevelop the affected part

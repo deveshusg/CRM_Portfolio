@@ -1,5 +1,6 @@
 check,expected,actual,passed
 PSI >= 0 and self-PSI = 0,"0, 0.0","0, 0.0",True
-bands built correctly,"8-12% each, 0 missing","0.096-0.104, 0",True
-all snapshot dates monitored,30,30,True
+bands built correctly,"8-12% each, 0 missing","0.099-0.100, 0",True
+all snapshot dates monitored,34,34,True
+production backtest monitored,"72, 0 missing","72, 0 missing",True
 saved tables,"['calibration_over_time', 'csi', 'monitoring_summary', 'pd_psi', 'run_info', 'score_psi']","['calibration_over_time', 'csi', 'monitoring_summary', 'pd_psi', 'run_info', 'score_psi']",True

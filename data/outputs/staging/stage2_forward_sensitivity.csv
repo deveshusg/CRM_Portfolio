@@ -1,0 +1,4 @@
+basis,stage_2_loans,stage_2_balance,loan_share_or_pct_diff,balance_share_or_pct_diff
+Forward PD (reported),21136,4572029564.8,0.06194026351573123,0.05327824502327765
+Model PD (no forward scaling),37443,8251435209.7,0.10972886481924321,0.09615466843887915
+Difference (forward - model),-16307,-3679405644.8999996,-0.43551531661458753,-0.44591099019654945

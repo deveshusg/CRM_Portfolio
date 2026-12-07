@@ -4,4 +4,6 @@ loss event fields valid,0 / 0 / 0,0 / 0 / 0,True
 actual loss = sum of parts,0,0,True
 LGD windows respected,"0, train < test","0, 2022-12 < 2023-01",True
 every LTV band has a valid LGD,3 of 3,3 of 3,True
-saved tables,"['episode_outcomes', 'lgd_by_band', 'lgd_test', 'loss_events', 'run_info']","['episode_outcomes', 'lgd_by_band', 'lgd_test', 'loss_events', 'run_info']",True
+monotone LTV-band LGL and LGD,True / True,True / True,True
+lgd_in_default valid,"4 bands, valid bounds","4 bands, ok=True",True
+saved tables,"['episode_outcomes', 'lgd_by_band', 'lgd_in_default', 'lgd_test', 'loss_events', 'run_info']","['episode_outcomes', 'lgd_by_band', 'lgd_in_default', 'lgd_test', 'loss_events', 'run_info']",True

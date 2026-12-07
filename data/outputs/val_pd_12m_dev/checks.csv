@@ -1,4 +1,0 @@
-check,expected,actual,passed
-deciles complete,849476 / 10,849476 / 10,True
-no look-ahead in rolling origin,0,0,True
-saved tables,"['calibration_deciles', 'calibration_quarters', 'discrimination', 'findings', 'rating', 'rolling_origin', 'stability', 'tests']","['calibration_deciles', 'calibration_quarters', 'discrimination', 'findings', 'rating', 'rolling_origin', 'stability', 'tests']",True

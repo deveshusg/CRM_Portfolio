@@ -1,5 +1,0 @@
-check,expected,actual,passed
-PSI >= 0 and self-PSI = 0,"0, 0.0","0, 0.0",True
-bands built correctly,"8-12% each, 0 missing","0.098-0.102, 0",True
-all snapshot dates monitored,30,30,True
-saved tables,"['calibration_over_time', 'csi', 'monitoring_summary', 'pd_psi', 'run_info', 'score_psi']","['calibration_over_time', 'csi', 'monitoring_summary', 'pd_psi', 'run_info', 'score_psi']",True

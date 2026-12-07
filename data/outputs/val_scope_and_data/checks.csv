@@ -1,4 +1,5 @@
 check,expected,actual,passed
+no <NA> recount marked default,0,0,True
 recount covers every loan-month once,26441967,26441967,True
 findings well formed,0 / 0,0 / 0,True
 saved tables,"['data_quality', 'findings', 'inventory', 'sample_reconciliation', 'window_check']","['data_quality', 'findings', 'inventory', 'sample_reconciliation', 'window_check']",True

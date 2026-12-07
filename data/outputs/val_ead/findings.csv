@@ -1,8 +1,2 @@
 id,model,area,finding,evidence,severity,action
 EAD-01,EAD,validation,zero-rate annuity guard,0 zero-rate rows; build formula unguarded,medium,Document limitation and add a control or fix
-EAD-02,EAD,validation,A: schedule bias at 12m,+14.20%; MAE 16.34%,high,Correct or recalibrate EAD before ECL use
-EAD-03,EAD,validation,A: schedule bias at 24m,+20.38%; MAE 23.95%,high,Correct or recalibrate EAD before ECL use
-EAD-04,EAD,validation,A: schedule bias at 36m,+73.40%; MAE 78.57%,high,Correct or recalibrate EAD before ECL use
-EAD-05,EAD,validation,B: schedule x uplift bias at 12m,+15.42%; MAE 16.35%,high,Correct or recalibrate EAD before ECL use
-EAD-06,EAD,validation,B: schedule x uplift bias at 24m,+22.65%; MAE 24.48%,high,Correct or recalibrate EAD before ECL use
-EAD-07,EAD,validation,B: schedule x uplift bias at 36m,+77.30%; MAE 80.39%,high,Correct or recalibrate EAD before ECL use

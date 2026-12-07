@@ -1,3 +1,0 @@
-check,expected,actual,passed
-p-values valid,0,0,True
-saved tables,"['backtest', 'findings', 'macro_coefficients', 'rating', 'tests']","['backtest', 'findings', 'macro_coefficients', 'rating', 'tests']",True

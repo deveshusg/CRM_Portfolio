@@ -1,3 +1,4 @@
 check,expected,actual,passed
 p-values valid,0,0,True
+production backtest and root-cause findings,"0 invalid p, 0 dups, L-P1 consistent","0, 0, True",True
 saved tables,"['backtest', 'findings', 'macro_coefficients', 'rating', 'tests']","['backtest', 'findings', 'macro_coefficients', 'rating', 'tests']",True

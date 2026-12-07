@@ -1,7 +1,7 @@
 check,expected,actual,passed
 random formula agreement,1000 pairs; <= $0.01,1000 pairs; $0.00000000,True
-uplift factor reconciliation,36; <=1e-9,36; 1.78e-15,True
-bootstrap intervals,8 finite; point inside ?0.5pp,8; finite True; inside True,True
+uplift factor reconciliation,36; <=1e-9,36; 1.33e-15,True
+bootstrap intervals,8 finite; point inside ±0.5pp,8; finite True; inside True,True
 error horizon coverage,72,72,True
-saved-error reconciliation,<=1e-9; counts equal,1.92e-15; count gap 0,True
+saved-error reconciliation,<=1e-9; counts equal,1.89e-15; count gap 0,True
 saved tables,"['bias_intervals', 'error_by_horizon', 'findings', 'method_comparison', 'rating', 'sampled_annuity_pairs', 'tests']","['bias_intervals', 'error_by_horizon', 'findings', 'method_comparison', 'rating', 'sampled_annuity_pairs', 'tests']",True

@@ -1,6 +1,7 @@
 check,expected,actual,passed
 scenario weights sum,1.0,1.0,True
 loan-scenario coverage,1031307,1031307,True
+reported allowance,each difference <0.01 USD,1.862645149230957e-08,True
 five loans and monthly inputs,5 distinct; 0 missing,5 distinct; 0 missing,True
 validation computations,5 loans; 4 bridge groups; finite errors,5 loans; 4 groups; finite=True,True
-saved tables,"['findings', 'hand_months', 'hand_recalculation', 'lgd_sensitivity', 'movement_bridge', 'overlay', 'rating', 'scenario_sensitivity', 'tests']","['findings', 'hand_months', 'hand_recalculation', 'lgd_sensitivity', 'movement_bridge', 'overlay', 'rating', 'scenario_sensitivity', 'tests']",True
+saved tables,"['findings', 'hand_months', 'hand_recalculation', 'lgd_sensitivity', 'movement_bridge', 'overlay', 'pma_by_stage', 'rating', 'scenario_sensitivity', 'tests']","['findings', 'hand_months', 'hand_recalculation', 'lgd_sensitivity', 'movement_bridge', 'overlay', 'pma_by_stage', 'rating', 'scenario_sensitivity', 'tests']",True

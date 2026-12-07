@@ -1,7 +1,10 @@
 check,expected,actual,passed
 episode coverage,10425,"10425 rows, 10425 distinct",True
-flat P(loss) reproduction,0.087965791081,"(0.08796579108124618, 0.08796579108124618)",True
+band Aalen-Johansen,max difference <=1e-9,0.0,True
+training LGL weighting,max difference <=1e-09,5.551115123125783e-17,True
+LTV-band monotonicity,True / True,True / True,True
 all-event discounted LGL,<= 1e-09,0.00e+00,True
+in-default LGD reconciliation,<= 1e-09; counts equal,0; True,True
 loss-event coverage,478,478,True
 valid calibration p-values,0,0,True
-saved tables,"['discount_cases', 'findings', 'lgl_calibration', 'loss_probability_by_band', 'outcomes', 'rating', 'tests']","['discount_cases', 'findings', 'lgl_calibration', 'loss_probability_by_band', 'outcomes', 'rating', 'tests']",True
+saved tables,"['discount_cases', 'findings', 'in_default_lgd', 'lgl_calibration', 'loss_probability_by_band', 'outcomes', 'rating', 'tests', 'training_lgl']","['discount_cases', 'findings', 'in_default_lgd', 'lgl_calibration', 'loss_probability_by_band', 'outcomes', 'rating', 'tests', 'training_lgl']",True

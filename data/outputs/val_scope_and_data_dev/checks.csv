@@ -1,4 +1,0 @@
-check,expected,actual,passed
-recount covers every loan-month once,3464034,3464034,True
-findings well formed,0 / 0,0 / 0,True
-saved tables,"['data_quality', 'findings', 'inventory', 'sample_reconciliation', 'window_check']","['data_quality', 'findings', 'inventory', 'sample_reconciliation', 'window_check']",True

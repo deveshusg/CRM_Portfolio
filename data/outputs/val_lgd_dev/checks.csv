@@ -1,8 +1,0 @@
-check,expected,actual,passed
-episode coverage,1132,"1132 rows, 1132 distinct",True
-band Aalen-Johansen,max difference <=1e-9,0.0,True
-training LGL weighting,max difference <=1e-9,5.551115123125783e-17,True
-all-event discounted LGL,<= 1e-09,0.00e+00,True
-loss-event coverage,89,89,True
-valid calibration p-values,0,0,True
-saved tables,"['discount_cases', 'findings', 'lgl_calibration', 'loss_probability_by_band', 'outcomes', 'rating', 'tests', 'training_lgl']","['discount_cases', 'findings', 'lgl_calibration', 'loss_probability_by_band', 'outcomes', 'rating', 'tests', 'training_lgl']",True

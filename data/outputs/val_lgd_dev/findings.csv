@@ -1,5 +1,0 @@
-id,model,area,finding,evidence,severity,action
-LGD-01,LGD,validation,LGL band sample train 3: >100,6,medium,Investigate and document a control or limitation
-LGD-02,LGD,validation,LGL band sample test 2: 81-100,8,medium,Investigate and document a control or limitation
-LGD-03,LGD,validation,LGL band sample test 3: >100,2,low,Investigate and document a control or limitation
-LGD-04,LGD,validation,test dollar loss backtest,"predicted $754,474; realised $1,072,677; error 42.2%",high,Recalibrate or add a justified adjustment before ECL use

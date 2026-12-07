@@ -1,6 +1,0 @@
-check,expected,actual,passed
-curves never fall,0,0,True
-curve at 24 = eda default_24m,0,0,True
-expected total = actual total,226,226.0,True
-monthly rate numerator and denominator,<= 1132 and 0 empty,1131 and 0,True
-saved tables,"['cell_rates', 'mix_vs_actual', 'monthly_default_rate', 'monthly_default_rate_ci', 'run_info', 'vintage_curves']","['cell_rates', 'mix_vs_actual', 'monthly_default_rate', 'monthly_default_rate_ci', 'run_info', 'vintage_curves']",True

@@ -1,6 +1,0 @@
-id,model,area,finding,evidence,severity,action
-P-01,12-month PD,tests,Jeffreys per decile is red on test,value 0.0,high,Investigate; recalibrate the intercept or refit
-P-02,12-month PD,tests,Hosmer-Lemeshow is red on test,value 0.0,high,Investigate; recalibrate the intercept or refit
-P-03,12-month PD,tests,calibration-in-the-large per quarter is red on test,value 8 of 10 flagged,high,Investigate; recalibrate the intercept or refit
-P-04,12-month PD,tests,PSI eltv_band is red on test,value 2.4421,high,Investigate; recalibrate the intercept or refit
-P-05,12-month PD,tests,PSI mob_band is red on test,value 8.4517,high,Investigate; recalibrate the intercept or refit

@@ -1,7 +1,0 @@
-check,expected,actual,passed
-all validation databases present,[],[],True
-findings well formed,0,0,True
-test lights known,0,0,True
-one rating per notebook,1,1,True
-ratings follow the rule,[],[],True
-saved tables,"['findings_log', 'overall', 'ratings', 'tests_all']","['findings_log', 'overall', 'ratings', 'tests_all']",True

@@ -1,4 +1,4 @@
 trigger,fires,detail
 coefficient unusable (wrong sign),False,none
-scenario outside fitted range,True,weighted lifetime PD +4.3542% points from extrapolation
+scenario outside fitted range,True,weighted lifetime PD +1.1773% points from extrapolation
 policy breaks the macro link,True,COVID forbearance 2020-21: left out of the fit; see section 4

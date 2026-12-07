@@ -1,5 +1,0 @@
-check,expected,actual,passed
-"one stage per loan, stage 3 = default",0 / 0 / 0,0 / 0 / 0,True
-backstops always apply,0,0,True
-capture monotone in M,0,0,True
-saved tables,"['lead_times', 'migration_matrix', 'run_info', 'seasoning_curve', 'sicr_rule', 'staged_live_book', 'threshold_tradeoff']","['lead_times', 'migration_matrix', 'run_info', 'seasoning_curve', 'sicr_rule', 'staged_live_book', 'threshold_tradeoff']",True

@@ -1,4 +1,4 @@
 check,expected,actual,passed
 scenario set complete,"weights = 1, paths and years complete","1.0, True, True",True
-reversion and ordering,"reverted, downside worst","True, downside",True
+reversion and ordering,"reverted, downside worst (12m & uncapped)","True, downside / downside (capped: base)",True
 live scenario PDs,1017216,1017216,True

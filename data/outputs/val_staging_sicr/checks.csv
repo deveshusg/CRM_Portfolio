@@ -1,5 +1,7 @@
 check,expected,actual,passed
+seasoning curve,max difference <=1e-9,0.0,True
 test inputs complete,unique keys; 0 missing,3079743 keys; 0 missing,True
+forward PD,max difference <=1e-9,1.1102230246251565e-16,True
+live stage reproduction,0,0,True
 weighted PD coverage,0 missing,0,True
-model-PD live stage reproduction,0,0,True
-saved tables,"['capture', 'findings', 'forward_staging', 'rating', 'sensitivity', 'stability', 'tests', 'vintage_ratio']","['capture', 'findings', 'forward_staging', 'rating', 'sensitivity', 'stability', 'tests', 'vintage_ratio']",True
+saved tables,"['capture', 'findings', 'forward_staging', 'rating', 'reference_sensitivity', 'seasoning_recount', 'sensitivity', 'stability', 'tests']","['capture', 'findings', 'forward_staging', 'rating', 'reference_sensitivity', 'seasoning_recount', 'sensitivity', 'stability', 'tests']",True

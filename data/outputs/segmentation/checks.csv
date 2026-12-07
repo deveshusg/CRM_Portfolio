@@ -1,0 +1,5 @@
+check,expected,actual,passed
+segments add up per field,0,0,True
+"LR statistics valid, all fields tested",0 and none,0 and [],True
+all development loans tested,"113,584 loans / 1,839 bads","113,584 loans / 1,839 bads",True
+saved tables,"['run_info', 'segment_rates', 'segment_tests', 'segmentation_decision']","['run_info', 'segment_rates', 'segment_tests', 'segmentation_decision']",True

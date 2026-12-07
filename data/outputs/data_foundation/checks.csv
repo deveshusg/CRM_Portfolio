@@ -12,8 +12,8 @@ lifetime test inside window,data inside 2023-01 to 2026-06,2023-01 to 2026-06,Tr
 lifetime train inside window,data inside 2016-01 to 2022-12,2016-02 to 2022-12,True
 pd_12m test inside window,data inside 2023-03 to 2025-06,2023-03 to 2025-06,True
 pd_12m train inside window,data inside 2017-03 to 2021-06,2017-03 to 2021-06,True
-scorecard test inside window,data inside 2022-01 to 2024-06,2022-01 to 2024-04,True
-scorecard train inside window,data inside 2016-01 to 2019-12,2016-01 to 2019-10,True
+scorecard test inside window,data inside 2019-01 to 2019-12,2019-01 to 2019-10,True
+scorecard train inside window,data inside 2016-01 to 2018-12,2016-01 to 2018-10,True
 ecl test covers window,within 3 months of both ends,0 / 0,True
 ecl train covers window,within 3 months of both ends,0 / 0,True
 lifetime test covers window,within 3 months of both ends,0 / 0,True
@@ -22,7 +22,7 @@ pd_12m test covers window,within 3 months of both ends,0 / 0,True
 pd_12m train covers window,within 3 months of both ends,0 / 0,True
 scorecard test covers window,within 3 months of both ends,0 / 2,True
 scorecard train covers window,within 3 months of both ends,0 / 2,True
-scorecard embargo,last train label < first test observation,last train vintage 2019-10 vs first test vintage 2022-01 (27 months apart; last train label 2022-02),True
+scorecard embargo,last train label < first test observation,last train vintage 2018-10 vs first test vintage 2019-01 (3 months apart; last train label 2024-02),True
 pd_12m embargo,last train label < first test observation,last train label 2022-06 vs first test observation 2023-03,True
 lifetime embargo,last train label < first test observation,last train label 2022-12 vs first test observation 2023-01,True
 lgd embargo,last train label < first test observation,last train label 2022-12 vs first test observation 2023-01,True

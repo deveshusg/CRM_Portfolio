@@ -1,4 +1,4 @@
 check,expected,actual,passed
 deciles complete,4893785 / 10,4893785 / 10,True
-no look-ahead in rolling origin,0,0,True
+no look-ahead & growing rolling pool,0 leaks / True,0 / True,True
 saved tables,"['calibration_deciles', 'calibration_quarters', 'discrimination', 'findings', 'rating', 'rolling_origin', 'stability', 'tests']","['calibration_deciles', 'calibration_quarters', 'discrimination', 'findings', 'rating', 'rolling_origin', 'stability', 'tests']",True

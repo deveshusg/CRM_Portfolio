@@ -1,20 +1,10 @@
 id,model,area,finding,evidence,severity,action
 L-01,lifetime PD,tests,Backtest intervals treat overlapping loan starts as independent,"a loan contributes a start in every month, so the effective sample is smaller",low,"Use one start per loan per year, or a loan-level bootstrap"
-L-02,lifetime PD,backtest,Chain under-predicts defaults from 1 current at every horizon,"observed/predicted [1.18, 1.21, 1.21]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
-L-03,lifetime PD,backtest,Chain under-predicts defaults from 2 30 dpd at every horizon,"observed/predicted [2.73, 3.56, 3.59]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
-L-04,lifetime PD,backtest,Chain under-predicts defaults from 3 60 dpd at every horizon,"observed/predicted [1.18, 1.34, 1.37]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
-L-05,lifetime PD,backtest,Chain under-predicts defaults from 5 forbearance at every horizon,"observed/predicted [2.77, 3.14, 3.24]",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
-L-06,scenarios,overlay,Overlay is 83% of the model lifetime PD,scenario inputs outside the fitted range are capped in the model,high,Book the overlay as a post-model adjustment in ECL and disclose it
-L-07,lifetime PD,tests,backtest 1 current at 12 months is red,value 0.0,high,Investigate
-L-08,lifetime PD,tests,backtest 1 current at 24 months is red,value 0.0,high,Investigate
-L-09,lifetime PD,tests,backtest 1 current at 36 months is red,value 0.0,high,Investigate
-L-10,lifetime PD,tests,backtest 2 30 dpd at 12 months is red,value 0.0,high,Investigate
-L-11,lifetime PD,tests,backtest 2 30 dpd at 24 months is red,value 0.0,high,Investigate
-L-12,lifetime PD,tests,backtest 2 30 dpd at 36 months is red,value 0.0,high,Investigate
-L-13,lifetime PD,tests,backtest 3 60 dpd at 12 months is red,value 0.0,high,Investigate
-L-14,lifetime PD,tests,backtest 3 60 dpd at 24 months is red,value 0.0,high,Investigate
-L-15,lifetime PD,tests,backtest 3 60 dpd at 36 months is red,value 0.0,high,Investigate
-L-16,lifetime PD,tests,backtest 5 forbearance at 12 months is red,value 0.0,high,Investigate
-L-17,lifetime PD,tests,backtest 5 forbearance at 24 months is red,value 0.0,high,Investigate
-L-18,lifetime PD,tests,backtest 5 forbearance at 36 months is red,value 0.0,high,Investigate
-L-19,lifetime PD,horizon,61% of lifetime PD lies beyond the tested 36 months,100% of balance has longer to run,medium,Run a sensitivity on long-horizon transition rates
+L-02,lifetime PD,backtest,Chain under-predicts defaults from 1 current (3/3 horizons flagged),"observed/predicted [1.18, 1.21, 1.21] across [12, 24, 36]m",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+L-03,lifetime PD,backtest,Chain under-predicts defaults from 2 30 dpd (3/3 horizons flagged),"observed/predicted [2.73, 3.56, 3.59] across [12, 24, 36]m",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+L-04,lifetime PD,backtest,Chain under-predicts defaults from 3 60 dpd (3/3 horizons flagged),"observed/predicted [1.18, 1.34, 1.37] across [12, 24, 36]m",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+L-05,lifetime PD,backtest,Chain under-predicts defaults from 5 forbearance (3/3 horizons flagged),"observed/predicted [2.77, 3.14, 3.24] across [12, 24, 36]m",high,"Re-estimate the matrix on recent transitions (cure and roll rates changed after COVID, see 2.02)"
+L-P1,lifetime PD,production chain,Production specification fails rolling-origin backtest,"11/72 cells inside 95% CI (56 red, 5 amber); 360m current ratio 3.85x",high,Address Markov duration-dependence and non-stationary cure/roll rates or calibrate an explicit lifetime PD scalar/overlay
+L-07,scenarios,overlay,Overlay is 13% of the model lifetime PD,scenario inputs outside the fitted range are capped in the model,medium,Book the overlay as a post-model adjustment in ECL and disclose it
+L-08,lifetime PD,tests,"scenario ordering (downside worst, upside best) is red","value {'base': 0.09067, 'downside': 0.08973, 'upside': 0.08887}",high,Investigate
+L-09,lifetime PD,horizon,76% of lifetime PD lies beyond the tested 36 months,100% of balance has longer to run,medium,Run a sensitivity on long-horizon transition rates

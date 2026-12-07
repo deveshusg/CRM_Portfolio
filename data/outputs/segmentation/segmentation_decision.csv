@@ -1,0 +1,6 @@
+field,segments_tested,level_lr,level_df,level_p,pattern_lr,pattern_df,pattern_p,second_largest_bads,pattern_differs,level_differs,size_ok,decision
+loan_purpose,3,8.28711623786512,2,0.015866296778999138,27.572448351951607,6,0.00011307988962332174,422,True,False,False,characteristic in the single model
+occupancy_status,3,4.039616822665266,2,0.13268088279869103,6.768282988668943,6,0.34280894153894875,116,False,False,False,no action
+term,3,53.57109820859114,2,2.3290769065517202e-12,6.2513123965436534,6,0.39563489850653355,167,False,True,False,characteristic in the single model
+first_time_homebuyer,2,22.98651372799941,1,1.6314185900249386e-06,18.747954214130004,3,0.0003082442720632776,549,True,True,False,characteristic in the single model
+channel,3,6.263521379092708,2,0.04364089150757667,27.341211639217363,6,0.00012497139074258212,567,True,False,False,characteristic in the single model

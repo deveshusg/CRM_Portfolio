@@ -7,3 +7,9 @@ archive/
 __pycache__/
 .ipynb_checkpoints/
 .vscode/
+# personal study notes and development-run outputs (not part of the published project)
+docs/WALKTHROUGH.md
+data/outputs/*_dev/
+*.tmp.duckdb
+# private study notes, not published
+study/
