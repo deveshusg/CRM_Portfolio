@@ -234,3 +234,25 @@ topics = ["scope_and_data", "scorecard", "pd_12m", "pd_lifetime", "lgd", "ead", 
 ecl_chain = ["pd_12m", "pd_lifetime", "lgd", "ead", "staging_sicr", "ecl_and_scenarios"]
 severities = ["high", "medium", "low"]
 ratings = ["not fit", "fit with conditions", "fit for use"]   # worst first
+
+# ---------------------------------------------------------------- 7 remediation
+
+[remediation_diagnosis]             # 7.01 (DEC-029; every margin fixed before the first run)
+seal_date = "2024-12-01"            # no feature or outcome after this month enters any estimate; 2025+ is kept for revalidation
+diagnosis_fit = ["2023-03-01", "2023-06-01"]      # 12-month PD snapshots used to fit the common shift
+diagnosis_assess = ["2023-09-01", "2023-12-01"]   # snapshots used to judge it (outcomes end 2024-12)
+reference = ["2017-03-01", "2021-06-01"]          # the champion's training snapshots
+regime_refit = ["2017-03-01", "2019-12-01"]       # pre-COVID refit window (regime sensitivity)
+oe_material = 1.15                  # observed/expected beyond 1.15 (or below 1/1.15) with its whole 95% CI = material
+oe_equivalent = 1.05                # whole 95% CI within 1/1.05-1.05 = equivalent (rules a cause out)
+transition_material = 0.25          # standardised transition-rate change of 25% = material
+hazard_ratio_material = 1.5         # memory effect: hazard-ratio CI above 1.5 = confirmed
+lgd_bias_material = 0.10            # LGD dollar bias beyond 10% = material
+lgd_bias_equivalent = 0.05          # within 5% = noise / equivalent
+fdr = 0.05                          # Benjamini-Hochberg false discovery rate for exploratory segment scans
+min_cell_defaults = 100             # exploratory cells need at least this many defaults
+max_weight = 10                     # cap on mix-standardisation weights
+bootstrap_runs = 200                # loan-cluster bootstrap resamples
+random_seed = 2016
+regime_refit_max_rows = 300_000
+memory_limit = "5GB"                # DuckDB memory limit (8 GB machine)
