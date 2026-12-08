@@ -62,4 +62,4 @@ The mathematics is compact; the practical work is ensuring every component uses 
 
 ## Model validation
 
-Independent validation asks whether the population, target, data, methodology, implementation, results, and use are defensible. A validation finding should state the evidence, the issue, severity, affected use, remediation, owner, and retest condition. A rating is a decision under uncertainty, not a chart colour.
+Independent validation asks whether the population, target, data, methodology, implementation, results, and use are defensible. A validation finding should state the evidence, the issue, severity, affected use, corrective action, owner, and retest condition. A rating is a decision under uncertainty, not a chart colour.
