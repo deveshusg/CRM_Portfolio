@@ -1,6 +1,0 @@
-check,expected,actual,passed
-2025 query rejected,True,True,True
-saved dates <= seal,True,True,True
-high findings covered,17,17,True
-residual excess reconciles,True,True,True
-FDR event floor,True,True,True

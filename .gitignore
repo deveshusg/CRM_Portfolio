@@ -13,3 +13,7 @@ data/outputs/*_dev/
 *.tmp.duckdb
 # private study notes, not published
 study/
+
+# remediation track: work in progress, not published yet
+notebooks/7_remediation/
+data/outputs/remediation_diagnosis/
